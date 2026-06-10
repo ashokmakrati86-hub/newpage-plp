@@ -1,0 +1,16 @@
+{
+  "name": "fair-lovely-product-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Product landing page with order form and email notifications.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^8.0.11"
+  }
+}

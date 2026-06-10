@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fair & Lovely Product Order</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="brand-bar" aria-label="Brand header">
+        <div class="brand-mark">
+          <span class="brand-name">Fair & Lovely</span>
+          <span class="brand-tag">Official order page</span>
+        </div>
+        <div class="brand-status">Cash on Delivery available</div>
+      </header>
+
+      <section class="hero" aria-label="Fair and Lovely product order page">
+        <div class="hero-media">
+          <img class="banner-img" src="/assets/fair-lovely-banner.jpeg" alt="Fair and Lovely skin glow product banner">
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Original product order</p>
+          <h1>Fair & Lovely Glow Cream</h1>
+          <p class="intro">
+            Smooth texture, daily-use comfort, and a clean finish make this cream a simple choice for your routine.
+          </p>
+          <div class="highlights" aria-label="Order benefits">
+            <span>Cash on Delivery</span>
+            <span>Quick confirmation</span>
+            <span>Email receipt</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-showcase" aria-label="Product summary">
+        <div class="product-showcase-card">
+          <div class="product-showcase-image">
+            <img src="/assets/fair-lovely-product.jpeg" alt="Fair and Lovely cream tube">
+          </div>
+
+          <div class="product-showcase-content">
+            <p class="eyebrow">Featured product</p>
+            <h2>Fair & Lovely Glow Cream</h2>
+            <ul class="product-points">
+              <li>Lightweight cream texture for easy daily use</li>
+              <li>Soft finish that feels comfortable on skin</li>
+              <li>Compact tube packaging for simple carry</li>
+              <li>Balanced for regular routine application</li>
+            </ul>
+
+            <div class="price-box" aria-label="Price details">
+              <span class="price-row">
+                <span class="price-label">Regular price</span>
+                <span class="price-value regular">300</span>
+              </span>
+              <span class="price-row offer">
+                <span class="price-label">Offer price</span>
+                <span class="price-value offer-value">199</span>
+              </span>
+              <label class="price-quantity" for="showcaseQuantity">
+                <span class="price-label">Buy quantity</span>
+                <select id="showcaseQuantity" name="showcaseQuantity" aria-label="Buy quantity">
+                  <option value="1">1 piece</option>
+                  <option value="2">2 pieces</option>
+                  <option value="3">3 pieces</option>
+                  <option value="4">4 pieces</option>
+                  <option value="5">5 pieces</option>
+                  <option value="6">6 pieces</option>
+                  <option value="7">7 pieces</option>
+                  <option value="8">8 pieces</option>
+                  <option value="9">9 pieces</option>
+                  <option value="10">10 pieces</option>
+                </select>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-section" aria-label="Order form">
+        <div class="order-copy">
+          <p class="eyebrow">Order now</p>
+          <h2>Delivery details</h2>
+          <p>
+            Kripaya correct phone number ra delivery address halnuhos. Team le order confirm garna contact garnecha.
+          </p>
+        </div>
+
+        <form id="orderForm" class="order-form" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Full name</span>
+              <input name="customerName" autocomplete="name" required placeholder="Your name">
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            </label>
+
+            <label>
+              <span>Phone number</span>
+              <input name="phone" autocomplete="tel" required placeholder="98XXXXXXXX">
+            </label>
+
+            <label>
+              <span>Quantity</span>
+              <input name="quantity" type="number" min="1" max="20" value="1" required>
+            </label>
+
+            <label>
+              <span>City</span>
+              <input name="city" autocomplete="address-level2" required placeholder="Kathmandu">
+            </label>
+
+            <label>
+              <span>Payment</span>
+              <select name="paymentMethod">
+                <option>Cash on Delivery</option>
+                <option>Online payment after confirmation</option>
+              </select>
+            </label>
+
+            <label class="wide">
+              <span>Delivery address</span>
+              <textarea name="address" rows="3" autocomplete="street-address" required placeholder="Street, ward, landmark"></textarea>
+            </label>
+
+            <label class="wide">
+              <span>Additional note</span>
+              <textarea name="note" rows="2" placeholder="Optional"></textarea>
+            </label>
+          </div>
+
+          <button class="submit-btn" type="submit">
+            <span>Order Now</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+            </svg>
+          </button>
+
+          <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
